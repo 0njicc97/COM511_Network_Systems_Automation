@@ -37,15 +37,17 @@ Linux (Ubuntu) - Operating system used for server environments.
 *What exercises did you complete. What results. Screen shots and notes*
 
 
-- Installed Apache on the ubuntu machine by uncommenting the following line on the ubuntu vagrant file*:   config.vm.provision "shell", inline: <<-SHELL
+- Installed Apache on the ubuntu machine by uncommenting the following line on the ubuntu vagrant file*:
+```
+   config.vm.provision "shell", inline: <<-SHELL
      apt-get update
      apt-get install -y apache2
   SHELL
+```
 
 
 
-
-
+```
 &#x20; *# Enable provisioning with a shell script. Additional provisioners such as*
 
 &#x20; *# Ansible, Chef, Docker, Puppet and Salt are also available. Please see the*
@@ -89,7 +91,7 @@ Last login: Fri Oct 30 05:27:09 2026 from 10.0.2.2*
 &#x20;            *├─2423 /usr/sbin/apache2 -k start*
 
 &#x20;            *└─2424 /usr/sbin/apache2 -k start*
-
+```
 
 
 
