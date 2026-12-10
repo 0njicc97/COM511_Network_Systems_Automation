@@ -3,6 +3,9 @@
 # Session 1
 
 ## Topics covered
+created and personalise my gitHub account
+created a personal fork of my repo
+begin writing notes and recording my own work in my own fork for later use in my report
 
 *What topics were covered in this session*
 
