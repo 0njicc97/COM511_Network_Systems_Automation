@@ -1,0 +1,20 @@
+---
+- name: Configure IP address on GNS3 Cisco Router via Telnet
+  hosts: gns3_routers
+  gather_facts: no
+
+  tasks:
+    - name: Configure IPv4 address on FastEthernet0/0
+      cisco.ios.ios_l3_interfaces:
+        config:
+          - name: FastEthernet0/0
+            ipv4:
+              - address: 192.168.1.1/24
+        state: merged
+
+    - name: Enable the interface (no shutdown)
+      cisco.ios.ios_interfaces:
+        config:
+          - name: FastEthernet0/0
+            enabled: true
+        state: merged
